@@ -25,6 +25,18 @@
   --c-ghost-d: rgb(29 47 92 / 0.07);   
   --c-ring: rgb(37 117 185 / 0.35);     
   --c-grain: rgb(29 47 92 / 0.07);
+  
+  --c-teal: #3fb4c9;
+  --c-lime: #c9df5b;
+  --c-mist: #cfe3f3;
+  --c-gold: #f2b01e;
+  --c-ghost-l: rgb(37 117 185 / 0.1);
+  --c-shine: rgb(255 255 255 / 0.55);
+  --grad-kb: linear-gradient(110deg, var(--c-navy) 0%, var(--c-blue) 100%);
+  --grad-kb-y: linear-gradient(110deg, var(--c-yellow) 0%, var(--c-lime) 100%);
+  --grad-text: linear-gradient(100deg, var(--c-navy) 0%, var(--c-blue-d) 70%, var(--c-navy) 100%);
+  --grad-mk: linear-gradient(90deg, var(--c-yellow) 0%, var(--c-lime) 100%);
+  --grad-pill: linear-gradient(110deg, var(--c-pale) 0%, var(--c-mist) 100%);
 
   
   --bg-dark: var(--c-navy);
