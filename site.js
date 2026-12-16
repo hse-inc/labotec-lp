@@ -84,21 +84,3 @@
     flush(); h.textContent = ''; h.appendChild(frag);
   });
 })();
-
-/* 3. 背景を流れる大きな英字ときらめき（案件の動き）。ページの data-label から作る。飾りなので aria-hidden の .deco に入れる */
-(() => {
-  const STARS = [['4%', '13%', 'tw', '0s'], ['90%', '9%', 'tw tw--b', '0.8s'], ['93%', '55%', 'tw', '1.5s'], ['3%', '90%', 'tw tw--b', '0.4s']];
-  document.querySelectorAll('.page[data-label]:not(.page--long)').forEach((pg, k) => {
-    let deco = pg.querySelector('.deco');
-    if (!deco) { deco = document.createElement('div'); deco.className = 'deco'; deco.setAttribute('aria-hidden', 'true'); pg.insertBefore(deco, pg.firstChild); }
-    if (!pg.querySelector('.flow-en')) {
-      const g = document.createElement('span'); g.className = 'ghost-en'; g.dataset.text = pg.dataset.label + '  ' + pg.dataset.label + '  ';
-      g.style.setProperty('--gy', k % 2 ? '72%' : '14%'); deco.insertBefore(g, deco.firstChild);
-    }
-    const dark = pg.dataset.tone === 'dark';
-    STARS.forEach(([x, y, cls, d]) => {
-      const t = document.createElement('span'); t.className = dark ? 'tw tw--w' : cls;
-      t.style.setProperty('--x', x); t.style.setProperty('--y', y); t.style.setProperty('--d', d); deco.appendChild(t);
-    });
-  });
-})();
